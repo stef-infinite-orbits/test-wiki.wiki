@@ -9,3 +9,5 @@ A list of things to verify:
 - How are the branches managed ?
 - Can we easily introduce images ?
 - Can we diff pages ?
+
+Add a link : [Second Page](https://github.com/stef-infinite-orbits/test-wiki/wiki/Second-Page)
