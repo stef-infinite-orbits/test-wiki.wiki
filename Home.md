@@ -18,3 +18,5 @@ There another problem : no hierarchy of pages - though this can be done through 
 
 
 Let's try with a permalink in the code base : [index](https://github.com/stef-infinite-orbits/test-wiki/blob/b984178239606c34f4d47f92da2b2451316f4b96/index.html)
+
+...not quite...
