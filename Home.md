@@ -8,4 +8,4 @@ A list of things to verify:
 - Can I impose a review before actual push ?
 - How are the branches managed ?
 - Can we easily introduce images ?
-
+- Can we diff pages ?
