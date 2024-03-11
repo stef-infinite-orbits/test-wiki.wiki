@@ -11,4 +11,7 @@ A list of things to verify:
 - Can we diff pages ?
 
 Add a link : [Second Page](https://github.com/stef-infinite-orbits/test-wiki/wiki/Second-Page)
+
 **WARNING** that's a problem. If the title of the second page changes, then the link breaks...
+
+There another problem : no hierarchy of pages - though this can be done through a custom side bar...
