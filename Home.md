@@ -15,3 +15,6 @@ Add a link : [Second Page](https://github.com/stef-infinite-orbits/test-wiki/wik
 **WARNING** that's a problem. If the title of the second page changes, then the link breaks...
 
 There another problem : no hierarchy of pages - though this can be done through a custom side bar...
+
+
+Let's try with a permalink in the code base : [index](https://github.com/stef-infinite-orbits/test-wiki/blob/b984178239606c34f4d47f92da2b2451316f4b96/index.html)
