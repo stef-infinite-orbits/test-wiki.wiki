@@ -1,0 +1,11 @@
+Welcome to the test-wiki wiki!
+
+This is the home page of the wiki.
+
+A list of things to verify:
+- Who can contribute ?
+- Who can see the pages ?
+- Can I impose a review before actual push ?
+- How are the branches managed ?
+- Can we easily introduce images ?
+
