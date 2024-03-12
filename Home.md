@@ -26,6 +26,8 @@ The knowledge base is made of two distinct parts:
 
 The current process owner is: **Stéphane Millet**.
 
+![ProcessConfiguration](https://github.com/stef-infinite-orbits/test-wiki/assets/162996849/0519d67d-8fb0-4986-bc05-cc9754dbfac8)
+
 ## Structure of the knowledge base
 
 The knowledge base is structured in the following way:
