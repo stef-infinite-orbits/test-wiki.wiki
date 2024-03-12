@@ -96,9 +96,10 @@ Rationale: maintainability.
 The code rules are verified by the following means:
 
 - Run of code checking tool on every piece of code (e.g. cppcheck).
+- Run of pretty printing tool <TBD> before final commit of the code.
 - By human cross reading to ensure the content of the code is understandable and correct (with regard to its intention, described in the design), and detect rule violation that would not be detected by tools.
 
 
 # MISRA Rules configuration
 
-The used code rule checking tool will be configured to verify the following MISRA rules: <<LINK TO RULES>>
+The used code rule checking tool will be configured to verify the following MISRA rules: <TBD>
