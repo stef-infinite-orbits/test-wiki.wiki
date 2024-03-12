@@ -28,21 +28,21 @@ The current process owner is: **Stéphane Millet**.
 
 ## Structure of the knowledge base
 
-The knwoledge base is structured in the following way:
+The knowledge base is structured in the following way:
 
-'''
+````
 root/
   + index.md        (this file)
   + images/        (a folder where to store global images)
   + topic1_Folder  (a folder where to store a topic files)
   + topic2_Folder  (etc...)
-'''
+````
 
 Each topic folder shall be structured in the following way:
 
-'''
+````
 Topic_Folder/
   + index.md       (the topic file)
   + images/        (a folder where to store topic images)
   + other files or folders to be referenced by index.md
-'''
+````
