@@ -53,3 +53,4 @@ Topic_Folder/
 # Topics
 
 - [Code documentation](https://github.com/stef-infinite-orbits/test-wiki/wiki/Code-Documentation)
+- [Coding Rules](https://github.com/stef-infinite-orbits/test-wiki/wiki/Coding-Rules)
