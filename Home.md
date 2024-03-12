@@ -48,3 +48,8 @@ Topic_Folder/
   + images/        (a folder where to store topic images)
   + other files or folders to be referenced by index.md
 ````
+
+
+# Topics
+
+- [Code documentation](https://github.com/stef-infinite-orbits/test-wiki/wiki/Code-Documentation)
