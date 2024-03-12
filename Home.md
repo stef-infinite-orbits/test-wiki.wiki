@@ -1,22 +1,49 @@
-Welcome to the test-wiki wiki!
-
-This is the home page of the wiki.
-
-A list of things to verify:
-- Who can contribute ?
-- Who can see the pages ?
-- Can I impose a review before actual push ?
-- How are the branches managed ?
-- Can we easily introduce images ?
-- Can we diff pages ?
-
-Add a link : [Second Page](https://github.com/stef-infinite-orbits/test-wiki/wiki/Second-Page)
-
-**WARNING** that's a problem. If the title of the second page changes, then the link breaks...
-
-There another problem : no hierarchy of pages - though this can be done through a custom side bar...
+Welcome to the Infinite Orbits Flight SW knowledge base !!!
 
 
-Let's try with a permalink in the code base : [index](https://github.com/stef-infinite-orbits/test-wiki/blob/b984178239606c34f4d47f92da2b2451316f4b96/index.html)
+# Flight SW knowledge base
+==========================
 
-...not quite...
+
+## What is this ?
+
+The Flight SW knowledge base is the place where all processes, how-tos, and tool configuration to build the Infinite Orbits flight SW is going to be stored and maintained.
+
+Any member of the Flight SW team can refer to this knowledge base to learn how to proceed for every flight SW related activity. Contribution to improvements is also welcome.
+
+## A temporary solution
+
+The current solution is to use a GitHub based wiki. While this allows for a quick start, and working with minimum tooling, it may be too simplistic for medium term future needs. But, the company might be switching to more complete knowledge base tools like e.g. `Confluence`. When the company switches to a more comprehensive tool, having started with GitHub will allow easy conversion.
+
+## Baseline and Working Repository
+
+The knowledge base is made of two distinct parts:
+
+- The **baseline** is a read-only content that present the actual applicable set of processes, rules and how-to.
+  It is accessible through [this wiki page](https://github.com/stef-infinite-orbits/test-wiki/wiki/Home).
+- The **working repository** is a GitHub project which anyone can clone on its own PC. This allows:
+  - Local access to the processes.
+  - Local update of the processes in order to propose an improvement. When pushing the modified processes (aka "the proposal"), the **process owner** will be prompt to review the proposal, and if accepted, the process owner will merge it to the next working repository version, and to the baseline, at the appropriate time.
+
+The current process owner is: **Stéphane Millet**.
+
+## Structure of the knowledge base
+
+The knwoledge base is structured in the following way:
+
+'''
+root/
+  + index.md        (this file)
+  + images/        (a folder where to store global images)
+  + topic1_Folder  (a folder where to store a topic files)
+  + topic2_Folder  (etc...)
+'''
+
+Each topic folder shall be structured in the following way:
+
+'''
+Topic_Folder/
+  + index.md       (the topic file)
+  + images/        (a folder where to store topic images)
+  + other files or folders to be referenced by index.md
+'''
