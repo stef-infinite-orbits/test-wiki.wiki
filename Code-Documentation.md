@@ -20,6 +20,7 @@ The file header shall be located at the top of the code file shall provide the f
 
 - File name.
 - Infinite Orbits copyright.
+- Author (last update) + date (last update)
 - Objective or purpose of the code that is inside the file.
 - Relations to other files for help of understanding.
 
